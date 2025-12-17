@@ -1,0 +1,5 @@
+# Link de eficiencia de operadores
+https://public.tableau.com/views/Eficaciadeoperadores/Dashboard1?:language=es-ES&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link
+
+# Link de eficiencia del call center
+https://public.tableau.com/shared/2B99C5PPT?:display_count=n&:origin=viz_share_link
