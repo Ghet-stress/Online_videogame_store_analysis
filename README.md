@@ -1,7 +1,7 @@
-# Portafolio de Análisis de datos 
+# Alan Galván | Data Analyst Portfolio 📊
+Analista de Datos apasionado por transformar datos crudos en estrategias de negocio accionables. Especializado en SQL, Python (Pandas, Scikit-learn) y Visualización de Datos (Tableau, Power BI).
 
-Este repositorio contiene una colección de proyectos análisis de datos completado por Alan Galván. Cada proyecto contiene en su directorio un los datasets, código analítico y un resumen detallado de los hallazgos.
-
+[LinkedIn](https://www.linkedin.com/in/alan-galvan/) | [Tableau Public](TU_LINK_DE_TABLEAU) | [Email](TU_EMAIL)
 ---
 
 ## Proyectos
@@ -160,3 +160,41 @@ Para replicar este análisis, sigue estos pasos:
 * **Pandas & NumPy:** Para manipulación y análisis de datos.
 * **Matplotlib & Seaborn:** Para visualización de datos.
 * **SciPy.Stats:** Para las pruebas de hipótesis.
+
+# 📞 Análisis de Eficiencia Operativa: Call Me Maybe
+**Identificación de ineficiencias y optimización del rendimiento de operadores**
+
+Este proyecto se centra en el análisis del comportamiento de los operadores de un servicio de telefonía virtual para identificar perfiles ineficaces y proponer estrategias de mejora basadas en datos.
+
+## 🎯 El Problema de Negocio
+La empresa "Call Me Maybe" necesita optimizar su servicio. El objetivo es identificar operadores que no están cumpliendo con los estándares de calidad y eficiencia, basándose en tres pilares:
+1.  **Llamadas perdidas:** Alta tasa de llamadas entrantes no atendidas.
+2.  **Tiempo de espera:** Clientes que esperan demasiado antes de ser atendidos.
+3.  **Productividad saliente:** Baja cantidad de llamadas realizadas en perfiles de ventas/seguimiento.
+
+## 🛠️ Stack Tecnológico
+* **Python:** Pandas para manipulación de datos y NumPy para cálculos.
+* **Visualización:** Matplotlib y Seaborn para el análisis exploratorio (EDA).
+* **Estadística:** `statsmodels` para realizar pruebas de hipótesis sobre la ineficiencia.
+* **Dashboard:** Implementación preliminar con `Dash` para monitoreo de métricas.
+
+## 📊 Hallazgos Clave
+* **Mito Desmentido:** Contrario a la creencia inicial, la ineficacia **no está relacionada con la falta de experiencia**. Tras realizar pruebas estadísticas, se encontró que el grupo de operadores ineficaces tenía, en promedio, la misma o incluso más antigüedad que el grupo eficiente.
+* **Gestión del Tiempo:** El grupo ineficaz mostró una tendencia a descuidar las llamadas perdidas a pesar de tener tiempos de respuesta cortos en las llamadas que sí atendían.
+* **Propuesta de Mejora:** Se identificó que un límite de **1 a 2 llamadas perdidas al mes** es el umbral óptimo para disparar alertas de capacitación antes de que afecte la retención de clientes.
+
+## 📈 Dashboards Interactivos (Tableau)
+
+### [Eficacia de operadores]
+
+**Visualización:** [https://public.tableau.com/app/profile/alan.galvan1824/viz/Eficaciadeoperadores/Dashboard1]
+
+<img width="1426" height="713" alt="operator_efficienty" src="https://github.com/user-attachments/assets/a8143e00-c472-4c1f-bbaa-42e66a531bc9" />
+
+## 💡 Impacto y Conclusiones
+Se recomendó un plan de capacitación enfocado en la **gestión de la disponibilidad** en lugar de solo rapidez de respuesta. La implementación de estos criterios permite a la empresa:
+* Priorizar la redistribución de carga de trabajo.
+* Establecer un sistema de incentivos basado en la reducción de llamadas perdidas.
+* Mejorar la experiencia del usuario final mediante una respuesta más consistente.
+
+---
